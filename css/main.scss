@@ -550,6 +550,13 @@ form {
   text-align: center;
 }
 
+// ...and its column shrinks to the box, so the scan sits right beside it
+@media (min-width: 760px) {
+  .postcard-record__images--awaiting {
+    grid-template-columns: minmax(0, 40rem) minmax(0, 1fr);
+  }
+}
+
 .postcard-metadata {
   font-size: var(--font-size-S);
   margin: 2em 0;

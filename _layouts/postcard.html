@@ -14,7 +14,7 @@ layout: default
 
   {% set hasReceivedImage = postcard.received and postcard.received.image and (postcard.received.image | assetExists) %}
   {% set awaitingPhoto = postcard.status == "received" and not hasReceivedImage %}
-  <div class="postcard-record__images{% if hasReceivedImage or awaitingPhoto %} postcard-record__images--paired{% endif %}">
+  <div class="postcard-record__images{% if hasReceivedImage or awaitingPhoto %} postcard-record__images--paired{% endif %}{% if awaitingPhoto %} postcard-record__images--awaiting{% endif %}">
     {% if awaitingPhoto %}
       <figure class="postcard-record__image postcard-record__image--received">
         <figcaption>Received</figcaption>
