@@ -94,7 +94,7 @@ With no received photograph, the original scan is the primary image.
 
 A postcard marked `received` with no photograph (e.g. #022, whose recipient never sent one) shows an empty portrait box in the received column: "Arrived but no photo received yet. 🥲". It goes away when a received photo is added.
 
-If a recipient sent a film, `NNN-received.mp4` (found by file name; no data field needed) plays muted on a loop in place of the received photo, which becomes its still frame. A small "Sound on" link toggles sound. With reduced motion turned on, it doesn't autoplay and shows normal video controls instead. First one: #040.
+If a recipient sent a film, `NNN-received.mp4` (found by file name; no data field needed) plays on a loop in place of the received photo, which becomes its still frame. Films have no sound (audio is stripped when processed). With reduced motion turned on, it doesn't autoplay and shows normal video controls instead. First one: #040.
 
 ## Images
 
@@ -118,7 +118,7 @@ Drop raw files into `assets/images/100postcards/_inbox/` with the postcard numbe
 - a name with `thumb` → thumbnail (Shawn crops these to the painted area himself), 400 px
 - a name with `received` or `rcvd` → recipient's photo, 2000 px
 - anything else → the scan with the paper edge, 1600 px
-- a video (`.mp4`, `.mov`, `.m4v`) → the recipient's film, `NNN-received.mp4`, 720 px wide, H.264 at CRF 27 (~1 MB for 9 s); needs `ffmpeg`
+- a video (`.mp4`, `.mov`, `.m4v`) → the recipient's film, `NNN-received.mp4`, 720 px wide, H.264 at CRF 27, audio removed (~1 MB for 9 s); needs `ffmpeg`
 
 Sources are then moved into `_originals/100postcards/` (git-ignored, never published); the inbox folder stays, empty. Needs ImageMagick (`convert`). If a record lacks the matching `painting`/`received` path, add it to `_data/postcards.json`.
 

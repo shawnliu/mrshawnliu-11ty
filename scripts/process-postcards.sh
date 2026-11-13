@@ -5,7 +5,7 @@
 #   postcard-painting-001.jpg   -> the scan (paper edge included)
 #   postcard-1-thumb.jpg        -> cropped to the painting, used for the thumbnail
 #   001-received.jpg or -rcvd   -> the recipient's photo
-#   any video (.mp4/.mov) with 001 -> the recipient's film, NNN-received.mp4 (720px wide, loops
+#   any video (.mp4/.mov) with 001 -> the recipient's film, NNN-received.mp4 (720px wide, no sound, loops
 #                                 silently in place of the photo; the photo becomes its still frame)
 # Then run:  bash scripts/process-postcards.sh
 #
@@ -24,7 +24,7 @@ for src in "$IN"/*.{mp4,mov,m4v}; do
   id=$(printf '%03d' "$((10#$num))")
   dest="$OUT/$id-received.mp4"; keep="$ORIG/$id-received.${name##*.}"
   ffmpeg -v error -y -i "$src" -vf "scale='min(720,iw)':-2" -c:v libx264 -preset veryfast -crf 27 -pix_fmt yuv420p \
-    -c:a aac -b:a 96k -movflags +faststart "$dest"
+    -an -movflags +faststart "$dest"
   [ -e "$keep" ] && keep="${keep%.*}-$(date +%s).${keep##*.}"
   mv "$src" "$keep"
   echo "#$id film -> $dest ($(du -h "$dest" | cut -f1))"

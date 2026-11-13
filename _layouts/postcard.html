@@ -25,7 +25,7 @@ layout: default
         </div>
       </figure>
     {% elif hasReceivedVideo %}
-      {# A film from the recipient plays silently on a loop in place of the photo; the photo is its still frame. #}
+      {# A film from the recipient plays on a loop (no sound) in place of the photo; the photo is its still frame. #}
       <figure class="postcard-record__image postcard-record__image--received">
         <figcaption>Received</figcaption>
         <video
@@ -35,25 +35,16 @@ layout: default
           autoplay muted loop playsinline preload="metadata"
           aria-label="Film of postcard #{{ postcard.id | postcardId }} after arriving{% if postcard.destination %} in {{ postcard.destination }}{% endif %}"
         ></video>
-        <button type="button" class="postcard-record__sound" hidden>Sound on</button>
       </figure>
       <script>
+        // With reduced motion on, don't autoplay; show normal controls instead.
         (function () {
           var video = document.querySelector(".postcard-record__video");
-          var button = document.querySelector(".postcard-record__sound");
-          if (!video || !button) return;
-          if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          if (video && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
             video.removeAttribute("autoplay");
             video.pause();
             video.controls = true;
-            return;
           }
-          button.hidden = false;
-          button.addEventListener("click", function () {
-            video.muted = !video.muted;
-            if (!video.muted) video.play();
-            button.textContent = video.muted ? "Sound on" : "Sound off";
-          });
         })();
       </script>
     {% elif hasReceivedImage %}
