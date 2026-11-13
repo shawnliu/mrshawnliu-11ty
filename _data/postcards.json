@@ -435,10 +435,13 @@
     "title": "Ice water",
     "painted": "2026-07-06",
     "mailed": "2026-07-14",
-    "status": "missing",
+    "status": "received",
     "painting": {
       "image": "/assets/images/100postcards/032.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/032.jpg"
+    },
+    "received": {
+      "image": "/assets/images/100postcards/032-received.jpg"
     }
   },
   {
@@ -492,20 +495,26 @@
     "id": 37,
     "title": "Dow Fix",
     "painted": "2026-08-07",
-    "status": "painted",
+    "status": "received",
     "painting": {
       "image": "/assets/images/100postcards/037.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/037.jpg"
+    },
+    "received": {
+      "image": "/assets/images/100postcards/037-received.jpg"
     }
   },
   {
     "id": 38,
     "title": "Ice coffee",
     "painted": "2026-08-09",
-    "status": "painted",
+    "status": "received",
     "painting": {
       "image": "/assets/images/100postcards/038.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/038.jpg"
+    },
+    "received": {
+      "image": "/assets/images/100postcards/038-received.jpg"
     }
   },
   {
@@ -518,6 +527,10 @@
     "painting": {
       "image": "/assets/images/100postcards/039.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/039.jpg"
+    },
+    "notes": "I forgot to scan the postcard! Also, this is a repaint of postcard #24, which was lost in the mail.",
+    "received": {
+      "image": "/assets/images/100postcards/039-received.jpg"
     }
   },
   {
