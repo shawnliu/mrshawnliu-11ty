@@ -12,7 +12,9 @@ layout: default
     {% if postcard.title %}<h1>{{ postcard.title }}</h1>{% endif %}
   </header>
 
-  {% set hasReceivedImage = postcard.received and postcard.received.image and (postcard.received.image | assetExists) %}
+{% set receivedVideo = "/assets/images/100postcards/" ~ (postcard.id | postcardId) ~ "-received.mp4" %}
+  {% set hasReceivedVideo = receivedVideo | assetExists %}
+  {% set hasReceivedImage = hasReceivedVideo or (postcard.received and postcard.received.image and (postcard.received.image | assetExists)) %}
   {% set awaitingPhoto = postcard.status == "received" and not hasReceivedImage %}
   <div class="postcard-record__images{% if hasReceivedImage or awaitingPhoto %} postcard-record__images--paired{% endif %}{% if awaitingPhoto %} postcard-record__images--awaiting{% endif %}">
     {% if awaitingPhoto %}
@@ -22,6 +24,38 @@ layout: default
           Arrived but no photo received yet. 🥲
         </div>
       </figure>
+    {% elif hasReceivedVideo %}
+      {# A film from the recipient plays silently on a loop in place of the photo; the photo is its still frame. #}
+      <figure class="postcard-record__image postcard-record__image--received">
+        <figcaption>Received</figcaption>
+        <video
+          class="postcard-record__video"
+          src="{{ receivedVideo }}"
+          {% if postcard.received and postcard.received.image %}poster="{{ postcard.received.image }}"{% endif %}
+          autoplay muted loop playsinline preload="metadata"
+          aria-label="Film of postcard #{{ postcard.id | postcardId }} after arriving{% if postcard.destination %} in {{ postcard.destination }}{% endif %}"
+        ></video>
+        <button type="button" class="postcard-record__sound" hidden>Sound on</button>
+      </figure>
+      <script>
+        (function () {
+          var video = document.querySelector(".postcard-record__video");
+          var button = document.querySelector(".postcard-record__sound");
+          if (!video || !button) return;
+          if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            video.removeAttribute("autoplay");
+            video.pause();
+            video.controls = true;
+            return;
+          }
+          button.hidden = false;
+          button.addEventListener("click", function () {
+            video.muted = !video.muted;
+            if (!video.muted) video.play();
+            button.textContent = video.muted ? "Sound on" : "Sound off";
+          });
+        })();
+      </script>
     {% elif hasReceivedImage %}
       <figure class="postcard-record__image postcard-record__image--received">
         <figcaption>Received</figcaption>

@@ -5,6 +5,8 @@
 #   postcard-painting-001.jpg   -> the scan (paper edge included)
 #   postcard-1-thumb.jpg        -> cropped to the painting, used for the thumbnail
 #   001-received.jpg or -rcvd   -> the recipient's photo
+#   any video (.mp4/.mov) with 001 -> the recipient's film, NNN-received.mp4 (720px wide, loops
+#                                 silently in place of the photo; the photo becomes its still frame)
 # Then run:  bash scripts/process-postcards.sh
 #
 # Writes assets/images/100postcards/NNN.jpg (1600px), NNN-received.jpg (2000px)
@@ -15,6 +17,18 @@ cd "$(dirname "$0")/.."
 OUT=assets/images/100postcards IN=$OUT/_inbox ORIG=_originals/100postcards
 mkdir -p "$OUT/thumbnails" "$IN" "$ORIG/thumbnails"
 shopt -s nullglob nocaseglob
+for src in "$IN"/*.{mp4,mov,m4v}; do
+  name=$(basename "$src"); lower=$(echo "$name" | tr 'A-Z' 'a-z')
+  num=$(echo "$lower" | grep -oE '[0-9]{1,3}' | head -1 || true)
+  if [ -z "$num" ]; then echo "skip (no number): $name"; continue; fi
+  id=$(printf '%03d' "$((10#$num))")
+  dest="$OUT/$id-received.mp4"; keep="$ORIG/$id-received.${name##*.}"
+  ffmpeg -v error -y -i "$src" -vf "scale='min(720,iw)':-2" -c:v libx264 -preset veryfast -crf 27 -pix_fmt yuv420p \
+    -c:a aac -b:a 96k -movflags +faststart "$dest"
+  [ -e "$keep" ] && keep="${keep%.*}-$(date +%s).${keep##*.}"
+  mv "$src" "$keep"
+  echo "#$id film -> $dest ($(du -h "$dest" | cut -f1))"
+done
 for src in "$IN"/*.{jpg,jpeg,png,tif,tiff,heic,webp}; do
   name=$(basename "$src"); lower=$(echo "$name" | tr 'A-Z' 'a-z')
   num=$(echo "$lower" | grep -oE '[0-9]{1,3}' | head -1 || true)
