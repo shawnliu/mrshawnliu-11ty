@@ -547,10 +547,13 @@
     "id": 40,
     "title": "Ice coffee in swirly mug",
     "painted": "2026-08-10",
-    "status": "painted",
+    "status": "received",
     "painting": {
       "image": "/assets/images/100postcards/040.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/040.jpg"
+    },
+    "received": {
+      "image": "/assets/images/100postcards/040-received.jpg"
     }
   },
   {
