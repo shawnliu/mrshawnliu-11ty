@@ -554,7 +554,9 @@
     },
     "received": {
       "image": "/assets/images/100postcards/040-received.jpg"
-    }
+    },
+    "mailed": "2026-08-31",
+    "destination": "Warsaw, Poland"
   },
   {
     "id": 41,
