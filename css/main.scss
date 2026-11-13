@@ -542,6 +542,14 @@ form {
   max-width: 100%;
 }
 
+// A received card with no photo yet: an empty portrait postcard, like the grid's
+.postcard-record__image-pending--awaiting {
+  aspect-ratio: 2 / 3;
+  max-width: 40rem;
+  padding: 2em;
+  text-align: center;
+}
+
 .postcard-metadata {
   font-size: var(--font-size-S);
   margin: 2em 0;

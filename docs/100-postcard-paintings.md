@@ -92,6 +92,8 @@ The received photograph may be the more important record of the project's journe
 
 With no received photograph, the original scan is the primary image.
 
+A postcard marked `received` with no photograph (e.g. #022, whose recipient never sent one) shows an empty portrait box in the received column: "Arrived but no photo received yet. 🥲". It goes away when a received photo is added.
+
 ## Images
 
 ```text
