@@ -442,7 +442,8 @@
     },
     "received": {
       "image": "/assets/images/100postcards/032-received.jpg"
-    }
+    },
+    "destination": "New York, NY"
   },
   {
     "id": 33,
@@ -469,6 +470,9 @@
     "painting": {
       "image": "/assets/images/100postcards/034.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/034.jpg"
+    },
+    "received": {
+      "image": "/assets/images/100postcards/034-received.jpg"
     }
   },
   {
@@ -485,11 +489,13 @@
     "id": 36,
     "title": "Blue coffee cup",
     "painted": "2026-07-30",
-    "status": "painted",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/036.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/036.jpg"
-    }
+    },
+    "mailed": "2026-08-31",
+    "destination": "Johnson City, TN"
   },
   {
     "id": 37,
@@ -502,7 +508,9 @@
     },
     "received": {
       "image": "/assets/images/100postcards/037-received.jpg"
-    }
+    },
+    "mailed": "2026-08-31",
+    "destination": "Maplewood, NJ"
   },
   {
     "id": 38,
@@ -515,7 +523,9 @@
     },
     "received": {
       "image": "/assets/images/100postcards/038-received.jpg"
-    }
+    },
+    "mailed": "2026-08-31",
+    "destination": "London, UK"
   },
   {
     "id": 39,
