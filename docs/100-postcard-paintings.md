@@ -137,10 +137,10 @@ Added:
 - `postcards/postcard.njk`
 - `assets/images/100postcards/` and `assets/images/100postcards/thumbnails/`
 - `scripts/process-postcards.sh`
-- `redirects.11ty.js` and `legacy/` (for the switch from Jekyll; see Status)
+- `legacy/` (old Jekyll pages kept as-is; see Status)
 
 Modified:
-- `.eleventy.js`: postcard formatting, lookup, range, URL and image-existence filters (`postcardId`, `postcardDate`, `postcardStatus`, `postcardById`, `numberRange`, `postcardArchiveUrl`, `assetExists`); passthrough for `legacy/`; inbox filtered out of the `assets` passthrough; `11ty.js` added to template formats.
+- `.eleventy.js`: postcard formatting, lookup, range, URL and image-existence filters (`postcardId`, `postcardDate`, `postcardStatus`, `postcardById`, `numberRange`, `postcardArchiveUrl`, `assetExists`); passthrough for `legacy/`; inbox filtered out of the `assets` passthrough.
 - `css/main.scss`: archive and detail-page styles.
 - `index.html`: homepage link to "100 Postcards".
 
@@ -153,7 +153,7 @@ As of Nov 8, 2026:
 - Work is on branch `feature/100-postcard-paintings`, still uncommitted and undeployed.
 - The archive is now one page with all 100 positions (`postcardRanges.json` and the range pages were dropped; they were never published). Cards are at least 100px wide (8 across), in 2:3 cells. A dot after the number marks received postcards, with a key above the grid.
 - Scans and thumbnails exist for #001–#020; received photos for #002, #004–#009, #011–#014, #016, #018–#020.
-- Ready for the switch from the Jekyll site (`shawnliu.github.io`): `redirects.11ty.js` writes `/x.html` forwarders for every page, and old standalone Jekyll pages (Israel, fun/*, favorite albums, 2021 posts) are copied as-is from `legacy/`. Hosting will be Netlify (already connected to this repo), not GitHub Pages.
+- Ready for the switch from the Jekyll site (`shawnliu.github.io`): old `.html` URLs (`/about.html`, `/zoomzoom/…/club-14.html`) keep working because Netlify serves `/x.html` from `x/index.html` on its own. (A `redirects.11ty.js` that wrote `/x.html` forwarder pages was removed Nov 15: on Netlify it made `/x/` serve the forwarder and loop.) Old standalone Jekyll pages (Israel, fun/*, favorite albums, 2021 posts) are copied as-is from `legacy/`. Hosting will be Netlify (already connected to this repo), not GitHub Pages.
 - The original project spec is outside this repo, on Shawn's Mac: `~/Documents/ChatGPT/100 Postcard Paintings/100-postcard-paintings-spec.md`.
 
 ## Next

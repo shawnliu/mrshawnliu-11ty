@@ -125,7 +125,7 @@ module.exports = function (eleventyConfig) {
       layouts: "_layouts",
       output: "_eleventy-output",
     },
-    templateFormats: ["html", "md", "njk", "scss", "11ty.js"],
+    templateFormats: ["html", "md", "njk", "scss"],
     markdownTemplateEngine: "njk",
     htmlTemplateEngine: "njk",
   };
