@@ -148,18 +148,16 @@ Removed: the old placeholder `100-postcard-paintings.html`; the archive template
 
 ## Status
 
-As of Nov 8, 2026:
+As of Nov 15, 2026:
 
-- Work is on branch `feature/100-postcard-paintings`, still uncommitted and undeployed.
-- The archive is now one page with all 100 positions (`postcardRanges.json` and the range pages were dropped; they were never published). Cards are at least 100px wide (8 across), in 2:3 cells. A dot after the number marks received postcards, with a key above the grid.
-- Scans and thumbnails exist for #001–#020; received photos for #002, #004–#009, #011–#014, #016, #018–#020.
-- Ready for the switch from the Jekyll site (`shawnliu.github.io`): old `.html` URLs (`/about.html`, `/zoomzoom/…/club-14.html`) keep working because Netlify serves `/x.html` from `x/index.html` on its own. (A `redirects.11ty.js` that wrote `/x.html` forwarder pages was removed Nov 15: on Netlify it made `/x/` serve the forwarder and loop.) Old standalone Jekyll pages (Israel, fun/*, favorite albums, 2021 posts) are copied as-is from `legacy/`. Hosting will be Netlify (already connected to this repo), not GitHub Pages.
+- **Live at https://mrshawnliu.com**, served by Netlify from this repo's `main` branch (Netlify rebuilds on every push to `main`). DNS is at Porkbun: ALIAS `@` → `apex-loadbalancer.netlify.com`, CNAME `www` → `mrshawnliu.netlify.app`; the HEY email records (MX, SPF, DMARC, DKIM CNAME) are unchanged. HTTPS is Netlify's Let's Encrypt certificate. The old Jekyll repo `shawnliu.github.io` no longer serves the domain (its GitHub Pages custom domain can be removed).
+- Work happens on `main` now; `feature/100-postcard-paintings` was merged.
+- Records #001–#059, all with scans, thumbnails and painted dates. Titles are data only.
+- Old `.html` URLs keep working: Netlify serves `/x.html` from `x/index.html`. Old standalone Jekyll pages (Israel, fun/*, favorite albums, 2021 posts) are served as-is from `legacy/`.
 - The original project spec is outside this repo, on Shawn's Mac: `~/Documents/ChatGPT/100 Postcard Paintings/100-postcard-paintings-spec.md`.
 
 ## Next
 
-- Commit and push.
-- Scans and thumbnails for #021–#023, #028–#031, #033–#044.
-- Merge into `main`: Netlify builds `main` to https://mrshawnliu.netlify.app (checked Nov 11: Netlify serves this repo's Eleventy build there), so that's the full preview. Then point mrshawnliu.com at Netlify; today it's served by GitHub Pages from the Jekyll repo `shawnliu.github.io`.
-- Records for the newer postcards (#045 onward); remaining received photographs.
+- New postcards: originals live in Dropbox › 2. Projects › 2. 100 Postcard Paintings (scans named `postcard-painting-NNN.jpg`; crops are not kept there). Shawn puts scan + crop in its `for website` folder; the scan moves to the folder root, both go through `scripts/process-postcards.sh`, and a record is added.
+- Mailed dates, destinations and statuses for the later postcards; remaining received photos.
 - The project announcement is planned for around 70 postcards, sent as a last email to the Zoom Zoom Drawing Club list on Buttondown.
