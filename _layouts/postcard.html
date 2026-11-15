@@ -8,8 +8,8 @@ layout: default
   </nav>
 
   <header class="postcard-record__header">
-    <div class="postcard-record__number">#{{ postcard.id | postcardId }}</div>
-    {% if postcard.title %}<h1>{{ postcard.title }}</h1>{% endif %}
+    {# Titles stay in the data for Shawn's own use; the page shows only the number. #}
+    <h1>#{{ postcard.id | postcardId }}</h1>
   </header>
 
 {% set receivedVideo = "/assets/images/100postcards/" ~ (postcard.id | postcardId) ~ "-received.mp4" %}
@@ -63,7 +63,7 @@ layout: default
         <img
           class="postcard-record__painting"
           src="{{ postcard.painting.image }}"
-          alt="Postcard painting #{{ postcard.id | postcardId }}{% if postcard.title %}, {{ postcard.title }}{% endif %}"
+          alt="Postcard painting #{{ postcard.id | postcardId }}"
         >
       {% else %}
         <div class="postcard-record__image-pending" role="img" aria-label="Image for postcard #{{ postcard.id | postcardId }} is being prepared">

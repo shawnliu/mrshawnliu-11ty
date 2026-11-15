@@ -7,5 +7,5 @@ pagination:
   alias: postcard
 permalink: "/100-postcard-paintings/{{ postcard.id | postcardId }}/index.html"
 eleventyComputed:
-  title: "Postcard #{{ postcard.id | postcardId }}{% if postcard.title %}: {{ postcard.title }}{% endif %}"
+  title: "Postcard #{{ postcard.id | postcardId }}"
 ---

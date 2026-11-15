@@ -48,7 +48,7 @@ All optional fields are handled gracefully. Decisions:
 - No recipient names are published.
 - `destination` is plain text.
 - Received dates are not tracked.
-- "Untitled" only appears when explicitly entered; a missing title stays blank.
+- Titles are kept in the data for Shawn's own use and are not shown anywhere on the site (Nov 15, 2026): the page heading, page title and alt text use only the number.
 - Notes appear as plain text.
 
 ## Statuses
@@ -79,7 +79,7 @@ The original spreadsheet was transcribed into records for **#001–#044**, inclu
 
 ## Individual postcard pages
 
-Generated from the JSON data. Each shows: permanent number, optional title, painted and mailed dates, destination, status, optional notes, the original scan, and an optional received photograph.
+Generated from the JSON data. Each shows: the number as the heading (no title), painted and mailed dates, destination, status, optional notes, the original scan, and an optional received photograph.
 
 The received photograph may be the more important record of the project's journey, so when one exists:
 

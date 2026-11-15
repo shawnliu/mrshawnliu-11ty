@@ -435,6 +435,7 @@
     "title": "Ice water",
     "painted": "2026-07-06",
     "mailed": "2026-07-14",
+    "destination": "New York, NY",
     "status": "received",
     "painting": {
       "image": "/assets/images/100postcards/032.jpg",
@@ -442,8 +443,7 @@
     },
     "received": {
       "image": "/assets/images/100postcards/032-received.jpg"
-    },
-    "destination": "New York, NY"
+    }
   },
   {
     "id": 33,
@@ -489,18 +489,20 @@
     "id": 36,
     "title": "Blue coffee cup",
     "painted": "2026-07-30",
+    "mailed": "2026-08-31",
+    "destination": "Johnson City, TN",
     "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/036.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/036.jpg"
-    },
-    "mailed": "2026-08-31",
-    "destination": "Johnson City, TN"
+    }
   },
   {
     "id": 37,
     "title": "Dow Fix",
     "painted": "2026-08-07",
+    "mailed": "2026-08-31",
+    "destination": "Maplewood, NJ",
     "status": "received",
     "painting": {
       "image": "/assets/images/100postcards/037.jpg",
@@ -508,14 +510,14 @@
     },
     "received": {
       "image": "/assets/images/100postcards/037-received.jpg"
-    },
-    "mailed": "2026-08-31",
-    "destination": "Maplewood, NJ"
+    }
   },
   {
     "id": 38,
     "title": "Ice coffee",
     "painted": "2026-08-09",
+    "mailed": "2026-08-31",
+    "destination": "London, UK",
     "status": "received",
     "painting": {
       "image": "/assets/images/100postcards/038.jpg",
@@ -523,9 +525,7 @@
     },
     "received": {
       "image": "/assets/images/100postcards/038-received.jpg"
-    },
-    "mailed": "2026-08-31",
-    "destination": "London, UK"
+    }
   },
   {
     "id": 39,
@@ -538,15 +538,17 @@
       "image": "/assets/images/100postcards/039.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/039.jpg"
     },
-    "notes": "I forgot to scan the postcard! Also, this is a repaint of postcard #24, which was lost in the mail.",
     "received": {
       "image": "/assets/images/100postcards/039-received.jpg"
-    }
+    },
+    "notes": "I forgot to scan the postcard! Also, this is a repaint of postcard #24, which was lost in the mail."
   },
   {
     "id": 40,
     "title": "Ice coffee in swirly mug",
     "painted": "2026-08-10",
+    "mailed": "2026-08-31",
+    "destination": "Warsaw, Poland",
     "status": "received",
     "painting": {
       "image": "/assets/images/100postcards/040.jpg",
@@ -554,9 +556,7 @@
     },
     "received": {
       "image": "/assets/images/100postcards/040-received.jpg"
-    },
-    "mailed": "2026-08-31",
-    "destination": "Warsaw, Poland"
+    }
   },
   {
     "id": 41,
@@ -600,6 +600,8 @@
   },
   {
     "id": 45,
+    "title": "Coupon on steps",
+    "painted": "2026-09-04",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/045.jpg",
@@ -608,6 +610,8 @@
   },
   {
     "id": 46,
+    "title": "Dog with green purse",
+    "painted": "2026-09-08",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/046.jpg",
@@ -616,6 +620,8 @@
   },
   {
     "id": 47,
+    "title": "Waffle house",
+    "painted": "2026-09-09",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/047.jpg",
@@ -624,6 +630,8 @@
   },
   {
     "id": 48,
+    "title": "Chair with purple pad",
+    "painted": "2026-09-13",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/048.jpg",
@@ -632,6 +640,8 @@
   },
   {
     "id": 49,
+    "title": "Boats on beach",
+    "painted": "2026-09-25",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/049.jpg",
@@ -640,6 +650,8 @@
   },
   {
     "id": 50,
+    "title": "banans in taipei",
+    "painted": "2026-10-13",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/050.jpg",
@@ -648,6 +660,8 @@
   },
   {
     "id": 51,
+    "title": "Unconsoled",
+    "painted": "2026-10-18",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/051.jpg",
@@ -656,6 +670,8 @@
   },
   {
     "id": 52,
+    "title": "Mustang",
+    "painted": "2026-10-19",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/052.jpg",
@@ -664,6 +680,8 @@
   },
   {
     "id": 53,
+    "title": "Banan peel",
+    "painted": "2026-10-28",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/053.jpg",
@@ -672,6 +690,8 @@
   },
   {
     "id": 54,
+    "title": "Pink wall with shadows",
+    "painted": "2026-10-29",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/054.jpg",
@@ -680,6 +700,8 @@
   },
   {
     "id": 55,
+    "title": "You Can See Everything",
+    "painted": "2026-11-01",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/055.jpg",
@@ -688,6 +710,8 @@
   },
   {
     "id": 56,
+    "title": "Safety cone & tree branch",
+    "painted": "2026-11-02",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/056.jpg",
@@ -696,6 +720,8 @@
   },
   {
     "id": 57,
+    "title": "L Cap",
+    "painted": "2026-11-03",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/057.jpg",
@@ -704,6 +730,8 @@
   },
   {
     "id": 58,
+    "title": "Bolt, fallen leaves",
+    "painted": "2026-11-05",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/058.jpg",
@@ -712,6 +740,8 @@
   },
   {
     "id": 59,
+    "title": "coupon paper on the ground with fallen leaves",
+    "painted": "2026-11-09",
     "status": "painted",
     "painting": {
       "image": "/assets/images/100postcards/059.jpg",

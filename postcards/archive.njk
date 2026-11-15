@@ -31,12 +31,12 @@ permalink: "/100-postcard-paintings/index.html"
     {% set postcard = postcards | postcardById(id) %}
     <li id="{{ id | postcardId }}" class="postcard-position{% if postcard %} postcard-position--recorded postcard-position--{{ postcard.status }}{% else %} postcard-position--empty{% endif %}">
       {% if postcard %}
-        <a href="/100-postcard-paintings/{{ postcard.id | postcardId }}/" aria-label="Postcard #{{ postcard.id | postcardId }}{% if postcard.title %}: {{ postcard.title }}{% endif %}">
+        <a href="/100-postcard-paintings/{{ postcard.id | postcardId }}/" aria-label="Postcard #{{ postcard.id | postcardId }}">
           <span class="postcard-position__image">
             {% if postcard.painting.thumbnail | assetExists %}
               <img
                 src="{{ postcard.painting.thumbnail }}"
-                alt="Postcard painting #{{ postcard.id | postcardId }}{% if postcard.title %}, {{ postcard.title }}{% endif %}"
+                alt="Postcard painting #{{ postcard.id | postcardId }}"
                 loading="lazy"
               >
             {% else %}
