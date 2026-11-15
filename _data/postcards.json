@@ -701,5 +701,21 @@
       "image": "/assets/images/100postcards/057.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/057.jpg"
     }
+  },
+  {
+    "id": 58,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/058.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/058.jpg"
+    }
+  },
+  {
+    "id": 59,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/059.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/059.jpg"
+    }
   }
 ]
