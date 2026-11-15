@@ -597,5 +597,109 @@
       "image": "/assets/images/100postcards/044.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/044.jpg"
     }
+  },
+  {
+    "id": 45,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/045.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/045.jpg"
+    }
+  },
+  {
+    "id": 46,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/046.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/046.jpg"
+    }
+  },
+  {
+    "id": 47,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/047.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/047.jpg"
+    }
+  },
+  {
+    "id": 48,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/048.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/048.jpg"
+    }
+  },
+  {
+    "id": 49,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/049.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/049.jpg"
+    }
+  },
+  {
+    "id": 50,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/050.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/050.jpg"
+    }
+  },
+  {
+    "id": 51,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/051.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/051.jpg"
+    }
+  },
+  {
+    "id": 52,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/052.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/052.jpg"
+    }
+  },
+  {
+    "id": 53,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/053.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/053.jpg"
+    }
+  },
+  {
+    "id": 54,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/054.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/054.jpg"
+    }
+  },
+  {
+    "id": 55,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/055.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/055.jpg"
+    }
+  },
+  {
+    "id": 56,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/056.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/056.jpg"
+    }
+  },
+  {
+    "id": 57,
+    "status": "painted",
+    "painting": {
+      "image": "/assets/images/100postcards/057.jpg",
+      "thumbnail": "/assets/images/100postcards/thumbnails/057.jpg"
+    }
   }
 ]
