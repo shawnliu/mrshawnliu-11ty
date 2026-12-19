@@ -595,6 +595,9 @@
     "painting": {
       "image": "/assets/images/100postcards/043.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/043.jpg"
+    },
+    "received": {
+      "image": "/assets/images/100postcards/043-received.jpg"
     }
   },
   {
