@@ -563,6 +563,7 @@
     "id": 41,
     "title": "Sky at Howard Beach",
     "painted": "2026-08-11",
+    "mailed": "2026-11-19",
     "destination": "Curitiba, Brazil",
     "status": "in_transit",
     "painting": {
@@ -604,6 +605,7 @@
     "id": 44,
     "title": "Walk Way",
     "painted": "2026-08-29",
+    "mailed": "2026-11-19",
     "destination": "London, UK",
     "status": "received",
     "painting": {
@@ -636,6 +638,7 @@
     "id": 47,
     "title": "Waffle house",
     "painted": "2026-09-09",
+    "mailed": "2026-12-03",
     "destination": "Brooklyn, NY",
     "status": "in_transit",
     "painting": {
@@ -647,7 +650,9 @@
     "id": 48,
     "title": "Chair with purple pad",
     "painted": "2026-09-13",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Tulsa, OK",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/048.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/048.jpg"
@@ -657,7 +662,9 @@
     "id": 49,
     "title": "Boats on beach",
     "painted": "2026-09-25",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Carlton, Australia",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/049.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/049.jpg"
@@ -667,7 +674,9 @@
     "id": 50,
     "title": "banans in taipei",
     "painted": "2026-10-13",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Dronfield, UK",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/050.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/050.jpg"
@@ -677,7 +686,9 @@
     "id": 51,
     "title": "Unconsoled",
     "painted": "2026-10-18",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Rupperswil, Switzerland",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/051.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/051.jpg"
@@ -687,7 +698,9 @@
     "id": 52,
     "title": "Mustang",
     "painted": "2026-10-19",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Svendborg, Denmark",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/052.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/052.jpg"
@@ -697,7 +710,9 @@
     "id": 53,
     "title": "Banan peel",
     "painted": "2026-10-28",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Dunedin, New Zealand",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/053.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/053.jpg"
@@ -707,7 +722,9 @@
     "id": 54,
     "title": "Pink wall with shadows",
     "painted": "2026-10-29",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Huntsville, Canada",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/054.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/054.jpg"
@@ -717,7 +734,9 @@
     "id": 55,
     "title": "You Can See Everything",
     "painted": "2026-11-01",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Anderson, SC",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/055.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/055.jpg"
@@ -727,6 +746,7 @@
     "id": 56,
     "title": "Safety cone & tree branch",
     "painted": "2026-11-02",
+    "mailed": "2026-12-03",
     "destination": "Arabi, LA",
     "status": "received",
     "painting": {
@@ -741,7 +761,9 @@
     "id": 57,
     "title": "L Cap",
     "painted": "2026-11-03",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Baton Rouge, LA",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/057.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/057.jpg"
@@ -751,7 +773,9 @@
     "id": 58,
     "title": "Bolt, fallen leaves",
     "painted": "2026-11-05",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Rochester, NY",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/058.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/058.jpg"
@@ -761,7 +785,9 @@
     "id": 59,
     "title": "coupon paper on the ground with fallen leaves",
     "painted": "2026-11-09",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Auckland, New Zealand",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/059.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/059.jpg"
@@ -771,7 +797,9 @@
     "id": 60,
     "title": "Ozu, Equinox Flower",
     "painted": "2026-11-11",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Bristol, UK",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/060.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/060.jpg"
@@ -781,7 +809,9 @@
     "id": 61,
     "title": "Lost, do not chase",
     "painted": "2026-11-13",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Hastings, NE",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/061.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/061.jpg"
@@ -791,7 +821,9 @@
     "id": 62,
     "title": "Consider the Lobster",
     "painted": "2026-11-20",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Minneapolis, MN",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/062.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/062.jpg"
@@ -801,7 +833,9 @@
     "id": 63,
     "title": "Coupon mailing with leaves",
     "painted": "2026-11-30",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Bromley, UK",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/063.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/063.jpg"
@@ -811,7 +845,9 @@
     "id": 64,
     "title": "Dog out car window",
     "painted": "2026-12-01",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Frankfurt, Germany",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/064.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/064.jpg"
@@ -821,7 +857,9 @@
     "id": 65,
     "title": "Person near Atlantic Ave",
     "painted": "2026-12-02",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Toronto, Canada",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/065.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/065.jpg"
@@ -831,7 +869,9 @@
     "id": 66,
     "title": "\"Love bird\"",
     "painted": "2026-12-03",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Pont-Scorff, France",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/066.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/066.jpg"
@@ -841,7 +881,9 @@
     "id": 67,
     "title": "Coupon mailing, wet",
     "painted": "2026-12-05",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Bern, Switzerland",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/067.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/067.jpg"
@@ -851,7 +893,9 @@
     "id": 68,
     "title": "Coffee spill",
     "painted": "2026-12-07",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Decatur, GA",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/068.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/068.jpg"
@@ -861,7 +905,9 @@
     "id": 69,
     "title": "Thank you trash bag",
     "painted": "2026-12-08",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Muscat, Oman",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/069.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/069.jpg"
@@ -871,7 +917,9 @@
     "id": 70,
     "title": "Pizza trash can",
     "painted": "2026-12-09",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Romainville, France",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/070.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/070.jpg"
@@ -881,7 +929,9 @@
     "id": 71,
     "title": "15 Dozen Eggs",
     "painted": "2026-12-15",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "South Bend, IN",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/071.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/071.jpg"
@@ -891,7 +941,9 @@
     "id": 72,
     "title": "Banana on trash bag",
     "painted": "2026-12-16",
-    "status": "painted",
+    "mailed": "2026-12-23",
+    "destination": "Bratislava, Slovakia",
+    "status": "in_transit",
     "painting": {
       "image": "/assets/images/100postcards/072.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/072.jpg"
