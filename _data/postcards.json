@@ -492,10 +492,13 @@
     "painted": "2026-07-30",
     "mailed": "2026-08-31",
     "destination": "Johnson City, TN",
-    "status": "in_transit",
+    "status": "received",
     "painting": {
       "image": "/assets/images/100postcards/036.jpg",
       "thumbnail": "/assets/images/100postcards/thumbnails/036.jpg"
+    },
+    "received": {
+      "image": "/assets/images/100postcards/036-received.jpg"
     }
   },
   {
